@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson-velvet: #8c0b0e;
+  --color-plum-berry: #5e0f3a;
+  --color-peony-blush: #e6bac9;
+  --color-champagne-shimmer: #dca784;
+  --color-pearl-silk: #faf5f4;
+
+  --color-light-primary: #650004;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #8c0b0e;
+  --color-light-on-primary-container: #ff9589;
+  --color-light-secondary: #983f69;
+  --color-light-on-secondary: #ffffff;
+  --color-light-tertiary: #47260c;
+  --color-light-surface: #fff8f8;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #fff0f3;
+  --color-light-surface-container: #f9eaee;
+  --color-light-surface-container-high: #f3e5e8;
+  --color-light-surface-container-highest: #eddfe2;
+  --color-light-on-surface: #211a1c;
+  --color-light-on-surface-variant: #59413e;
+  --color-light-outline: #8d706d;
+  --color-light-outline-variant: #e1bfba;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", sans-serif;
+  --font-body: "Raleway", sans-serif;
+  --font-label: "Raleway", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: var(--color-light-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
